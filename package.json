@@ -1,0 +1,18 @@
+{
+  "name": "shopify-xrechnung-scripttag-app",
+  "version": "1.0.0",
+  "description": "Zero-Bloat Shopify Embedded App (no storefront JS injection) generating German XRechnung 3.0 EN 16931 UBL XML from B2B orders and auditing March-2027 deprecated ScriptTags + leftover CDN scripts.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://xrechnung-guard.tryouraitools.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/shopify-xrechnung-scripttag-app.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_shopify_app.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

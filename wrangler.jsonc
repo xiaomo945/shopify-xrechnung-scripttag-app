@@ -1,0 +1,22 @@
+{
+  "name": "shopify-xrechnung-scripttag-app",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "vars": {
+    "APP_HANDLE": "zero-bloat-xrechnung-scripttag-guard",
+    "MANAGED_PRICING_MONTHLY_USD": "19"
+  }
+}

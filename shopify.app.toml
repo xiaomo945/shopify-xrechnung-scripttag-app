@@ -1,0 +1,17 @@
+name = "Zero-Bloat XRechnung & ScriptTag Guard"
+client_id = "<SHOPIFY_CLIENT_ID>"
+application_url = "https://xrechnung-guard.tryouraitools.com"
+embedded = true
+
+[access_scopes]
+scopes = "read_orders,read_script_tags,read_themes"
+
+[webhooks]
+api_version = "2026-10"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+  uri = "/webhooks/compliance"
+
+[pos]
+embedded = false
