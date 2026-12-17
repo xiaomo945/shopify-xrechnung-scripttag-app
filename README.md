@@ -1,9 +1,9 @@
 # Zero-Bloat XRechnung EN 16931 & March-2027 ScriptTag Guard (Shopify Embedded App)
 
-> **Companion Tools & Offline Compliance Suite (`TryOurAITools` Track B):**
-> - ⚡ **Stateless Edge API (`HTTP 200`)**: [`eu-trade-preflight-api` OpenAPI 3.1](https://eu-trade-preflight-api.f76560453.workers.dev/openapi.yaml) · [`/health`](https://eu-trade-preflight-api.f76560453.workers.dev/health) (`POST /v1/xrechnung/validate`, `/v1/eudr/geojson-check`, `/v1/dpp/gs1-link-lint`)
-> - 🛡️ **Storefront & IDE A11y / ScriptTag Companion Tools**: [Shopify EAA WCAG Self-Check (`Free Browser Tool`)](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [`edge-storefront-wcag-scripttag-auditor` (`SF1 $29`)](https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd) · [`eaa-wcag-source-linter` (`EA1 $39`)](https://www.creem.io/product/prod_YVZgW9vWTkLqxrYAU6LDX)
-> - 🧰 **All-Access Offline Vault Suite**: [Complete `/kit/`](https://tryouraitools.com/kit/) · [BP1 All-Access Bundle (`$149`)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
+> **3-Second Quickstart & Offline Compliance Suite (`TryOurAITools` Track B):**
+> - ⚡ **Run Local Self-Test & Edge API (`HTTP 200`)**: `git clone https://github.com/xiaomo945/shopify-xrechnung-scripttag-app && npm test` · [`eu-trade-preflight-api` OpenAPI 3.1](https://eu-trade-preflight-api.f76560453.workers.dev/openapi.yaml) · [`/health`](https://eu-trade-preflight-api.f76560453.workers.dev/health)
+> - 🛡️ **60s Free Browser Check & IDE/Edge Extensions**: [Shopify EAA WCAG Self-Check (`Free Browser Tool`)](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [`edge-storefront-wcag-scripttag-auditor` (`SF1 $29`)](https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd) · [`eaa-wcag-source-linter` (`EA1 $39`)](https://www.creem.io/product/prod_YVZgW9vWTkLqxrYAU6LDX)
+> - 🧰 **All-Access Offline Vault Suite**: [Complete `/kit/`](https://tryouraitools.com/kit/) · [BP1 All-Access Bundle (`$149` Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
 
 Built to address two urgent Shopify merchant deadlines with **0% storefront JS injection** (zero Lighthouse drag):
 
