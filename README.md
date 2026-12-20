@@ -5,10 +5,15 @@
 > - 🛡️ **60s Free Browser Check, Extensions & Demo**: [Peppol EN 16931 & XRechnung Validator (`PE1 $79`)](https://tryouraitools.com/tools/peppol-en16931-xml-validator/) ([`PE1` Creem Checkout](https://www.creem.io/product/prod_CaRw9GUClZHqBQhGRs56K) · [Fix Peppol EN 16931 BR-CO-16 Errors Guide](https://tryouraitools.com/guides/peppol-en16931/fix-peppol-en16931-xrechnung-br-co-16-xml-errors/)) · [Shopify EAA WCAG Self-Check (`Free Browser Tool`)](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [`edge-storefront-wcag-scripttag-auditor` (`SF1 $29`)](https://www.creem.io/product/prod_6gtRYAOMwmIxH80b8edzJd) · [`eaa-wcag-source-linter` (`EA1 $39`)](https://www.creem.io/product/prod_YVZgW9vWTkLqxrYAU6LDX) · [📺 30s Demo Video (`MP4`)](https://github.com/xiaomo945/eaa-wcag-source-linter/releases/download/v1.0.0/B2B_Short_02_Shopify_EAA_WCAG_1080x1920_60fps.mp4)
 > - 🧰 **Offline Vault Suite & Fixed-Scope 48h Service**: [Complete `/kit/`](https://tryouraitools.com/kit/) · [BP1 All-Access Bundle (`$149` Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [OD1 Fixed-Scope 48h Shopify EAA/ScriptTag Audit (`$249` Creem)](https://www.creem.io/product/prod_OQNEmEEhztnCEnPstrM0f)
 
-Built to address two urgent Shopify merchant deadlines with **0% storefront JS injection** (zero Lighthouse drag):
+Two separate workflows for Shopify merchants:
 
-1. **German B2B E-Invoicing (2027-01-01)**: Generates verified **EN 16931 / XRechnung 3.0 UBL 2.1 XML** from Admin GraphQL B2B orders (`BT-10` Leitweg-ID, ISO 13616 **IBAN Mod-97**, `BT-109 + BT-110 == BT-112` tax rounding check).
+1. **German domestic B2B e-invoice preparation**: Generates verified **EN 16931 / XRechnung 3.0 UBL 2.1 XML** from Admin GraphQL B2B orders (`BT-10` Leitweg-ID, ISO 13616 **IBAN Mod-97**, `BT-109 + BT-110 == BT-112` tax rounding check).
 2. **March-2027 Shopify ScriptTag Deprecation**: Read-only scan of Admin `scriptTags` & `layout/theme.liquid` identifying legacy ScriptTags and uninstalled third-party app CDN leftovers (`Judge.me`, `Loox`, `Klaviyo`, `Privy`, `Yotpo`, `Omnisend`, `Hextom`, `PushOwl`).
+
+## Check which dates and requirements apply
+
+- Germany's domestic B2B e-invoice rules have separate receiving and issuing timelines. The federal finance ministry describes issuance transition rules through the end of 2026 and through the end of 2027 for qualifying issuers with preceding-year turnover no greater than €800,000. Other exceptions can apply. Consult the [official BMF e-invoicing FAQ](https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html) for your situation.
+- For Shopify storefront ScriptTags, use [Shopify's official migration guidance](https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation/storefront). The ScriptTag check supports migration planning; the XRechnung check supports invoice formatting. Each is a technical check.
 
 ## Local Test & Shopify App Review Compliance
 
