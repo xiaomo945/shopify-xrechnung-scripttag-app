@@ -31,5 +31,6 @@ npm test
 - **Shopify CSV Export Fixer (Xero / QBO)**: https://tryouraitools.com/tools/shopify-csv-export-fixer/ (fixes UTF-8 BOM, currency symbols & date import errors locally)
 - **Public 2027 Zero-Upload Toolkit Gist**: https://gist.github.com/xiaomo945/5741533cfd8a7bc8ec312853a1c6e551
 - **Free 1-Page 2027 EU GPSR Product Safety Technical File Checklist (Gist)**: https://gist.github.com/xiaomo945/dfb472af9ce8fc2a7a06df0dd900dbe9
+- **Free 1-Page 2027 Shopify EU VAT, OSS & IOSS Quarterly Quick Check (Gist)**: https://gist.github.com/xiaomo945/906bdd77050bb0542aab722f2a24676b
 
 Disclaimer: XML formatting & audit utility only; confirm final tax submissions with your German tax advisor.
