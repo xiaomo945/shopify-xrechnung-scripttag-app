@@ -33,5 +33,7 @@ npm test
 - **Free 1-Page 2027 EU GPSR Product Safety Technical File Checklist (Gist)**: https://gist.github.com/xiaomo945/dfb472af9ce8fc2a7a06df0dd900dbe9
 - **Free 1-Page 2027 Shopify EU VAT, OSS & IOSS Quarterly Quick Check (Gist)**: https://gist.github.com/xiaomo945/906bdd77050bb0542aab722f2a24676b
 - **All 10 Free 2027 Compliance & Seller Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
+- **Free 1-Page 2027 Shopify Multi-Channel CSV & Xero/QBO Quick Fixer (Gist)**: https://gist.github.com/xiaomo945/5c3c76d0747e0e012dad841c6d4da4f5
+- **Free 1-Page 2027 Visa CE 3.0 & Shopify Chargeback Evidence Checklist (Gist)**: https://gist.github.com/xiaomo945/0da17a271d4b3758f9b4f99dec47031f
 
 Disclaimer: XML formatting & audit utility only; confirm final tax submissions with your German tax advisor.
