@@ -25,4 +25,10 @@ npm test
 - **Mandatory GDPR Webhooks**: `/webhooks/compliance` (`customers/data_request`, `customers/redact`, `shop/redact`) verified via constant-time `X-Shopify-Hmac-Sha256` on raw body bytes (`401` on bad/missing signature, `200` on valid signature).
 - **Managed Pricing Only**: Free unlimited ScriptTag audit + `$19/mo` Monthly Pro plan via Shopify Billing API (zero external payment forms).
 
+## Free Browser-Local Companion Tools (Zero Upload)
+
+- **Shopify EU/UK VAT PDF Invoice Generator**: https://tryouraitools.com/tools/shopify-vat-pdf-invoice-generator/ (client-side PDF generation with reverse-charge & VAT ID formatting)
+- **Shopify CSV Export Fixer (Xero / QBO)**: https://tryouraitools.com/tools/shopify-csv-export-fixer/ (fixes UTF-8 BOM, currency symbols & date import errors locally)
+- **Public 2027 Zero-Upload Toolkit Gist**: https://gist.github.com/xiaomo945/5741533cfd8a7bc8ec312853a1c6e551
+
 Disclaimer: XML formatting & audit utility only; confirm final tax submissions with your German tax advisor.
