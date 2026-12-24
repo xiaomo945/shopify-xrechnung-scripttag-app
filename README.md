@@ -37,3 +37,8 @@ npm test
 - **Free 1-Page 2027 Visa CE 3.0 & Shopify Chargeback Evidence Checklist (Gist)**: https://gist.github.com/xiaomo945/0da17a271d4b3758f9b4f99dec47031f
 
 Disclaimer: XML formatting & audit utility only; confirm final tax submissions with your German tax advisor.
+
+## Open Research Dataset (Study #10 - Germany § 14 UStG Jan 1, 2027 XRechnung Audit)
+- **20 DACH B2B & Payment SaaS Audit**: 16/20 lack OpenPeppol records (including 4/4 German payment SaaS vendors) and 20/20 omit public XRechnung / ZUGFeRD documentation.
+- **Open Sanitized Dataset & Charts (Public Gist)**: https://gist.github.com/xiaomo945/d9e704db78831a44c48ff64f8286ffb3
+- **Canonical Report**: https://tryouraitools.com/research/de-ustg-einvoice-xrechnung-audit-2027/?utm_source=github&utm_medium=readme&utm_campaign=shopify-xrechnung-scripttag-app
