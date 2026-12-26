@@ -47,3 +47,6 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 
 ### Free Q1 Quick-Check Gist
 - **Germany Jan 1 E-Rechnung (XRechnung 3.0 & ZUGFeRD 2.3) Checklist (DP-20)**: https://gist.github.com/xiaomo945/892bc99d805d1db61ec16033fab33b16
+
+## 2027 Shopify EU GPSR Art.19 Quick Reference
+- Free Public Setup Guide: [Shopify EU GPSR Art.19 Native Liquid & Metafield Checklist Gist](https://gist.github.com/xiaomo945/4d36b93f939b57f61308f6e7322a9f2f) | [All 24 Q1 Compliance Checklists](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
