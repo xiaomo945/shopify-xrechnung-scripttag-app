@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Germany 2027 E-Rechnung Leitweg-ID &amp; EU VAT ID Syntax Checker (Shopify B2B)</title>
+<meta name="description" content="Interactive client-side German Leitweg-ID and EU VAT ID format validator for Shopify B2B merchants preparing for section 14 UStG XRechnung 3.0.">
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.65;color:#111}input{padding:.5rem;width:280px;border:1px solid #ccc;border-radius:6px}button{background:#0b57d0;color:#fff;border:0;padding:.55rem 1rem;border-radius:6px;cursor:pointer}.box{background:#f5f7fb;padding:1rem;border-radius:8px;margin:1rem 0}a{color:#0b57d0}</style>
+</head>
+<body>
+<h1>Germany 2027 E-Rechnung Leitweg-ID &amp; EU VAT ID Preflight (Shopify B2B)</h1>
+<p>Interactive documentation companion for <code>xiaomo945/shopify-xrechnung-scripttag-app</code>. Validate German <code>Leitweg-ID</code> (BT-10) and EU B2B VAT ID syntax locally in your browser before issuing XRechnung 3.0 or reverse-charge VAT invoices.</p>
+<div class="box">
+  <label for="vat"><strong>Local EU VAT ID or German Leitweg-ID Check:</strong></label><br><br>
+  <input id="vat" value="DE123456789" placeholder="DE123456789 or 04011000-12345-03">
+  <button id="vbtn">Validate Syntax</button>
+  <p id="vres">Enter an EU VAT ID (e.g. DE123456789) or Leitweg-ID (e.g. 04011000-12345-03).</p>
+</div>
+<h2>Zero-Upload E-Rechnung &amp; Shopify EU VAT Tools</h2>
+<ul>
+  <li>Generate compliant B2B reverse-charge PDF invoices locally with <a href="https://tryouraitools.com/tools/shopify-vat-pdf-invoice-generator/">TryOurAITools Shopify EU VAT PDF Invoice Generator</a>.</li>
+  <li>Validate UBL 2.1 / CII XRechnung 3.0 XML against KoSIT rules in browser RAM via <a href="https://tryouraitools.com/tools/peppol-en16931-xml-validator/">TryOurAITools E-Rechnung &amp; Peppol EN 16931 Validator</a>.</li>
+  <li>Read our 2027 empirical benchmarks: <a href="https://tryouraitools.com/research/de-ustg-einvoice-xrechnung-audit-2027/">Germany section 14 UStG XRechnung Audit (2027)</a> and <a href="https://tryouraitools.com/research/eu-uk-shopify-vat-checkout-accessibility-study-2027/">EU/UK 100-Store Shopify VAT &amp; EAA Accessibility Study</a>.</li>
+</ul>
+<script>
+document.getElementById('vbtn').onclick=function(){
+  var v=(document.getElementById('vat').value||'').trim().toUpperCase();
+  var out=document.getElementById('vres');
+  if(/^DE\d{9}$/.test(v)){out.textContent='Valid German USt-IdNr syntax (DE + 9 digits). Verify active status in VIES before applying reverse charge.';}
+  else if(/^(AT|BE|FR|NL|ES|IT|PL|SE|IE)[A-Z0-9]{8,12}$/.test(v)){out.textContent='Valid EU VAT ID structural syntax for prefix '+v.slice(0,2)+'.';}
+  else if(/^\d{2,12}-[A-Z0-9]{1,30}-\d{2}$/.test(v)){out.textContent='Valid German Leitweg-ID (BT-10) three-segment structure (Grobadressierung - Feinadressierung - Pruefziffer).';}
+  else{out.textContent='Did not match standard EU VAT ID or 3-segment German Leitweg-ID syntax.';}
+};
+</script>
+</body>
+</html>
