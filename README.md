@@ -63,3 +63,7 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 ### Empirical Research: 2027 Retail & DTC DNSSEC, CAA & IPv6 Security Audit (#40)
 - **Full Empirical Report**: [2027 Retail & DTC DNSSEC, CAA & IPv6 Infrastructure Audit](https://tryouraitools.com/research/retail-dtc-dns-caa-dnssec-ipv6-audit-2027/) (96.0% of retail and DTC domains lack DNSSEC including 0/46 US Mass Retail, 93.2% of Shopify/DTC stores omit CAA records, and 14.7% still run authoritative DNS on GoDaddy)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/f0ee6f9d9feadf8bd086e9954da2f241)
+
+### Empirical Research: 2027 Retail & DTC HTTP Security Headers, HSTS Preload & Cookie Flag Audit (#42)
+- **Full Empirical Report**: [2027 Retail & DTC HTTP Security Headers & Cookie Flag Audit](https://tryouraitools.com/research/retail-dtc-http-security-headers-hsts-cookie-audit-2027/) (0/50 Shopify/DTC stores pass strict HSTS Preload, 58.0% / 87 of 150 set homepage cookies missing the `Secure` flag, and 80.0% omit `HttpOnly`)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/f47f66d79c50b0e9c394e60d2d71462c)
