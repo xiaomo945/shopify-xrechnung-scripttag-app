@@ -52,3 +52,6 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 - Free Public Setup Guide: [Shopify EU GPSR Art.19 Native Liquid & Metafield Checklist Gist](https://gist.github.com/xiaomo945/4d36b93f939b57f61308f6e7322a9f2f) | [All 24 Q1 Compliance Checklists](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
 - **Live Study #28 Canonical Report (2027 E-Commerce AI Shopping Robots, LLMs & JSON-LD Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/ecommerce-ai-shopping-robots-llms-jsonld-audit-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/25c0010729e8c04528954d18328b3057)
 - **Live Study #30 Canonical Report (2027 E-Commerce BNPL, Apple Pay, Klaviyo & ADA Overlay Stack Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/ecommerce-bnpl-accessibility-overlay-stack-audit-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/0483459cf1eb5add30059355c8c5b207)
+
+### Empirical Research: 2027 Retail & DTC DMARC/BIMI Email Spoofing Audit (#34)
+- **Full Empirical Report**: [2027 Retail & DTC DMARC/BIMI Email Spoofing Audit](https://tryouraitools.com/research/retail-dtc-dmarc-bimi-email-spoofing-audit-2027/) (40.4% of Shopify/DTC stores lack enforced DMARC vs 4.3% for Mass Retail, creating a 9.3x brand-spoofing exposure gap)
