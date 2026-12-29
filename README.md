@@ -71,3 +71,7 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 ### Empirical Research: 2027 Retail & DTC /.well-known/ Apple Pay, Mobile Links & security.txt Audit (#44)
 - **Full Empirical Report**: [2027 Retail & DTC /.well-known/ Apple Pay & Security Audit](https://tryouraitools.com/research/retail-dtc-well-known-apple-pay-mobile-security-audit-2027/) (Crawl of 150 retail/DTC brands: 81.6% / 40 of 49 Shopify/DTC stores configure Apple Pay verification vs only 2.0% / 1 of 49 with valid `security.txt` - a 40x deficit - while iOS Universal Links at 49.0% outpace Android App Links at 4.1% by 12x)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/ec250e57536195ee7576bb0150909c9d)
+
+### Empirical Research: 2027 Retail & DTC Outbound Email, Klaviyo DKIM & SPF 10-Lookup Audit (#48)
+- **Full Empirical Report**: [2027 Retail & DTC Klaviyo DKIM & SPF Lookup Audit](https://tryouraitools.com/research/retail-dtc-outbound-email-klaviyo-spf-lookup-audit-2027/) (Recursive DoH SPF and DKIM audit of 150 retail and DTC domains: 6.7% / 10 of 150 up to 18 lookups trigger RFC 7208 SPF PermError, 26.0% / 39 of 150 sit at or above 8 lookups including 34.1% of US Retail, while 56.8% of Shopify/DTC stores deploy Klaviyo DKIM and 75.0% route via SendGrid)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/599a41a5c2672ee900d190597bb3ed3f)
