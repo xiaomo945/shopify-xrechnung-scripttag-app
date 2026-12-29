@@ -59,3 +59,7 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 ### Empirical Research: 2027 Ecommerce Platform, Headless Next.js & CMP Audit (#36)
 - **Full Empirical Report**: [2027 Ecommerce Platform (Shopify/SFCC/Magento) & CMP Audit](https://tryouraitools.com/research/ecommerce-platform-shopify-sfcc-magento-cmp-audit-2027/) (Shopify leads at 48.7% / 73 stores, Next.js headless accounts for 29.3% / 44 stores, OneTrust holds 75.4% CMP share at 46/61, and Cloudflare proxies 56.7%)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/e46f5c7ef8bd000c3153b9037233e300)
+
+### Empirical Research: 2027 Retail & DTC DNSSEC, CAA & IPv6 Security Audit (#40)
+- **Full Empirical Report**: [2027 Retail & DTC DNSSEC, CAA & IPv6 Infrastructure Audit](https://tryouraitools.com/research/retail-dtc-dns-caa-dnssec-ipv6-audit-2027/) (96.0% of retail and DTC domains lack DNSSEC including 0/46 US Mass Retail, 93.2% of Shopify/DTC stores omit CAA records, and 14.7% still run authoritative DNS on GoDaddy)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/f0ee6f9d9feadf8bd086e9954da2f241)
