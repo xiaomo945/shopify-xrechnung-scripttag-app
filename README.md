@@ -67,3 +67,7 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 ### Empirical Research: 2027 Retail & DTC HTTP Security Headers, HSTS Preload & Cookie Flag Audit (#42)
 - **Full Empirical Report**: [2027 Retail & DTC HTTP Security Headers & Cookie Flag Audit](https://tryouraitools.com/research/retail-dtc-http-security-headers-hsts-cookie-audit-2027/) (0/50 Shopify/DTC stores pass strict HSTS Preload, 58.0% / 87 of 150 set homepage cookies missing the `Secure` flag, and 80.0% omit `HttpOnly`)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/f47f66d79c50b0e9c394e60d2d71462c)
+
+### Empirical Research: 2027 Retail & DTC /.well-known/ Apple Pay, Mobile Links & security.txt Audit (#44)
+- **Full Empirical Report**: [2027 Retail & DTC /.well-known/ Apple Pay & Security Audit](https://tryouraitools.com/research/retail-dtc-well-known-apple-pay-mobile-security-audit-2027/) (Crawl of 150 retail/DTC brands: 81.6% / 40 of 49 Shopify/DTC stores configure Apple Pay verification vs only 2.0% / 1 of 49 with valid `security.txt` - a 40x deficit - while iOS Universal Links at 49.0% outpace Android App Links at 4.1% by 12x)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/ec250e57536195ee7576bb0150909c9d)
