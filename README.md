@@ -55,3 +55,7 @@ Disclaimer: XML formatting & audit utility only; confirm final tax submissions w
 
 ### Empirical Research: 2027 Retail & DTC DMARC/BIMI Email Spoofing Audit (#34)
 - **Full Empirical Report**: [2027 Retail & DTC DMARC/BIMI Email Spoofing Audit](https://tryouraitools.com/research/retail-dtc-dmarc-bimi-email-spoofing-audit-2027/) (40.4% of Shopify/DTC stores lack enforced DMARC vs 4.3% for Mass Retail, creating a 9.3x brand-spoofing exposure gap)
+
+### Empirical Research: 2027 Ecommerce Platform, Headless Next.js & CMP Audit (#36)
+- **Full Empirical Report**: [2027 Ecommerce Platform (Shopify/SFCC/Magento) & CMP Audit](https://tryouraitools.com/research/ecommerce-platform-shopify-sfcc-magento-cmp-audit-2027/) (Shopify leads at 48.7% / 73 stores, Next.js headless accounts for 29.3% / 44 stores, OneTrust holds 75.4% CMP share at 46/61, and Cloudflare proxies 56.7%)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/e46f5c7ef8bd000c3153b9037233e300)
